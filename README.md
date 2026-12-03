@@ -370,7 +370,7 @@ Dado que el protocolo de producción de Silicon Motion es 100% propietario y no 
 3. **Análisis:** La pista clave fue encontrar repetidamente la secuencia `55 53 42 43` (`USBC` en orden *little-endian*), la firma de cada *Command Block Wrapper* (CBW). Eso reveló que MPTool no utiliza un protocolo USB crudo, sino el estándar USB Mass Storage *Bulk-Only*, enviando bloques de comandos SCSI (CDB), los mismos que usa un disco duro normal.
 4. **Extracción:** Con scripts de Python y `tshark`, se filtraron los comandos SCSI estándar (lectura/escritura) y se aislaron los *Vendor-Specific* (propietarios de Silicon Motion) hasta dar con la secuencia exacta de desbloqueo.
 
-### Los Comandos Secretos (CDBs)
+### Los Comandos (CDBs)
 
 Estos son los comandos hexadecimales que el software de Windows inyecta en el chip para desactivar el bloqueo:
 
