@@ -18,6 +18,8 @@ Este proyecto documenta la **ingeniería inversa** del protocolo de comunicació
 *   **Manejo de Interrupciones:** Captura `Ctrl+C` para detener la ejecución de forma segura sin dejar el pendrive en un estado inconsistente.
 *   **Salida Visual (ANSI Colors):** Interfaz de consola con colores para identificar éxitos (verde), errores (rojo) y advertencias (amarillo).
 
+![SMI Unlock](img/t1.png)
+
 ---
 
 ## 🛑 Contexto Técnico (El Problema)
