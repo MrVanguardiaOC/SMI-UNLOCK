@@ -40,7 +40,7 @@ Ciertos pendrives comerciales (frecuentemente usados como medios de recuperació
 
 ## ⚙️ Requisitos del Sistema
 
-Para ejecutar esta herramienta necesitas un sistema Linux (probado en Fedora; debería funcionar en cualquier distribución), las utilidades SCSI de Linux (`sg3_utils`) y Python 3.
+Para ejecutar esta herramienta necesitas un sistema Linux (probado en Fedora; debería funcionar en cualquier distribución) las utilidades SCSI de Linux (`sg3_utils`) y Python 3.
 
 ### Fedora / RHEL / openSUSE
 
